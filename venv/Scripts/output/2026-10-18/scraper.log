@@ -1,0 +1,168 @@
+2026-10-18 16:31:09,516 [INFO] Loaded 30 companies from config.
+2026-10-18 16:31:09,517 [INFO] Today's output folder: D:\Projects\early-explore-jobs\venv\Scripts\output\2026-10-18
+2026-10-18 16:31:12,882 [ERROR] [PhonePe] Failed to fetch (greenhouse) after 3 attempt(s): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true
+2026-10-18 16:31:12,883 [INFO] [PhonePe] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:31:12,883 [WARNING] [PhonePe] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:31:12,884 [INFO] [PhonePe] 0 job(s) matched all filters.
+2026-10-18 16:31:13,322 [INFO] [Mastercard] Phenom site reports 1119 total openings company-wide; pulling a best-effort keyword-scoped sample, not the full set.
+2026-10-18 16:31:16,351 [INFO] [Cohesity] Fetched 157 raw job(s) before filtering.
+2026-10-18 16:31:17,945 [INFO] [BP] Fetched 30 raw job(s) before filtering.
+2026-10-18 16:31:22,778 [INFO] [Cohesity] 4 job(s) matched all filters.
+2026-10-18 16:31:23,635 [INFO] [SAP] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:31:23,636 [WARNING] [SAP] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:31:23,636 [INFO] [SAP] 0 job(s) matched all filters.
+2026-10-18 16:31:24,733 [INFO] [NICE] Fetched 181 raw job(s) before filtering.
+2026-10-18 16:31:24,734 [INFO] [NICE] 0 job(s) matched all filters.
+2026-10-18 16:31:24,934 [ERROR] [DoorDash] Failed to fetch (doordash) after 3 attempt(s): 403 Client Error: Forbidden for url: https://careersatdoordash.com/job-search/?keyword=&location=India&spage=1
+2026-10-18 16:31:24,934 [INFO] [DoorDash] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:31:24,934 [WARNING] [DoorDash] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:31:24,935 [INFO] [DoorDash] 0 job(s) matched all filters.
+2026-10-18 16:31:28,613 [INFO] [Mastercard] Fetched 161 raw job(s) before filtering.
+2026-10-18 16:31:28,616 [INFO] [Mastercard] 28 job(s) matched all filters.
+2026-10-18 16:31:30,482 [ERROR] [UBS] UBS search POST failed (500 Server Error: Internal Server Error for url: https://jobs.ubs.com/TgNewUI/Search/Ajax/MatchedJobs). This site requires an 'RFT' anti-bot header this script cannot compute (see fetch_ubs_brassring docstring) -- likely needs a real browser to solve, not a header tweak.
+2026-10-18 16:31:30,488 [INFO] [UBS] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:31:30,488 [WARNING] [UBS] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:31:30,489 [INFO] [UBS] 0 job(s) matched all filters.
+2026-10-18 16:31:33,700 [INFO] [BP] 4 job(s) matched all filters.
+2026-10-18 16:31:33,702 [WARNING] [Microsoft] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-18 16:31:33,703 [INFO] [Microsoft] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:31:33,703 [WARNING] [Microsoft] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:31:33,704 [INFO] [Microsoft] 0 job(s) matched all filters.
+2026-10-18 16:31:36,653 [INFO] [Google] Page 1 returned identical results to the previous page -- &page= pagination isn't supported here, stopping.
+2026-10-18 16:31:36,656 [INFO] [Google] Fetched 20 raw job(s) before filtering.
+2026-10-18 16:31:36,658 [INFO] [Google] 1 job(s) matched all filters.
+2026-10-18 16:31:47,746 [INFO] [Barclays] Fetched 300 raw job(s) before filtering.
+2026-10-18 16:31:51,805 [INFO] [BlackRock] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:31:51,815 [WARNING] [BlackRock] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:31:51,815 [INFO] [BlackRock] 0 job(s) matched all filters.
+2026-10-18 16:31:53,267 [INFO] [Addepar] Fetched 112 raw job(s) before filtering.
+2026-10-18 16:31:53,269 [INFO] [Addepar] 0 job(s) matched all filters.
+2026-10-18 16:31:54,883 [INFO] [Razorpay] Fetched 25 raw job(s) before filtering.
+2026-10-18 16:31:54,884 [INFO] [Razorpay] 0 job(s) matched all filters.
+2026-10-18 16:31:58,411 [INFO] [BNY] Fetched 1382 raw job(s) before filtering.
+2026-10-18 16:32:00,330 [INFO] [Barclays] 6 job(s) matched all filters.
+2026-10-18 16:32:00,331 [WARNING] [VMware] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-18 16:32:00,331 [INFO] [VMware] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:32:00,332 [WARNING] [VMware] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:32:00,332 [INFO] [VMware] 0 job(s) matched all filters.
+2026-10-18 16:32:00,332 [WARNING] [Autodesk] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-18 16:32:00,332 [INFO] [Autodesk] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:32:00,332 [WARNING] [Autodesk] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:32:00,333 [INFO] [Autodesk] 0 job(s) matched all filters.
+2026-10-18 16:32:00,333 [WARNING] [Wells Fargo] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-18 16:32:00,333 [INFO] [Wells Fargo] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:32:00,333 [WARNING] [Wells Fargo] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:32:00,336 [INFO] [Wells Fargo] 0 job(s) matched all filters.
+2026-10-18 16:32:00,336 [WARNING] [Bank of America] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-18 16:32:00,336 [INFO] [Bank of America] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:32:00,337 [WARNING] [Bank of America] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:32:00,337 [INFO] [Bank of America] 0 job(s) matched all filters.
+2026-10-18 16:32:00,337 [WARNING] [Morgan Stanley] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-18 16:32:00,337 [INFO] [Morgan Stanley] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:32:00,337 [WARNING] [Morgan Stanley] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:32:00,337 [INFO] [Morgan Stanley] 0 job(s) matched all filters.
+2026-10-18 16:32:00,338 [WARNING] [PayPal] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-18 16:32:00,338 [INFO] [PayPal] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:32:00,338 [WARNING] [PayPal] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:32:00,338 [INFO] [PayPal] 0 job(s) matched all filters.
+2026-10-18 16:32:00,338 [WARNING] [Stripe] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-18 16:32:00,338 [INFO] [Stripe] Fetched 0 raw job(s) before filtering.
+2026-10-18 16:32:00,339 [WARNING] [Stripe] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 16:32:00,339 [INFO] [Stripe] 0 job(s) matched all filters.
+2026-10-18 16:32:06,775 [INFO] [Paytm] Fetched 182 raw job(s) before filtering.
+2026-10-18 16:32:06,776 [INFO] [Paytm] 0 job(s) matched all filters.
+2026-10-18 16:32:08,894 [INFO] [BNY] 2 job(s) matched all filters.
+2026-10-18 16:32:13,686 [INFO] [Nutanix] Fetched 267 raw job(s) before filtering.
+2026-10-18 16:32:17,035 [INFO] [Nutanix] 0 job(s) matched all filters.
+2026-10-18 16:32:19,197 [INFO] [Oracle] Fetched 2360 raw job(s) before filtering.
+2026-10-18 16:32:19,221 [INFO] [Oracle] 0 job(s) matched all filters.
+2026-10-18 16:32:28,062 [INFO] [Deloitte] Fetched 150 raw job(s) before filtering.
+2026-10-18 16:32:38,869 [INFO] [Deloitte] 0 job(s) matched all filters.
+2026-10-18 16:32:47,458 [INFO] [Amazon] Fetched 2315 raw job(s) before filtering.
+2026-10-18 16:32:47,471 [INFO] [Amazon] 4 job(s) matched all filters.
+2026-10-18 16:33:10,271 [INFO] [Deloitte South Asia] Fetched 806 raw job(s) before filtering.
+2026-10-18 16:33:20,912 [INFO] [Citi] Fetched 1085 raw job(s) before filtering.
+2026-10-18 16:34:11,383 [INFO] [JPMorgan Chase] Fetched 7250 raw job(s) before filtering.
+2026-10-18 16:34:49,078 [INFO] [JPMorgan Chase] 11 job(s) matched all filters.
+2026-10-18 16:35:07,404 [INFO] [Citi] 37 job(s) matched all filters.
+2026-10-18 16:35:18,110 [INFO] [Deloitte South Asia] 59 job(s) matched all filters.
+2026-10-18 16:35:18,182 [INFO] Skipped 154 job(s) already seen on a previous day.
+2026-10-18 16:35:18,233 [INFO] Done. 2 new matching job(s) this run (of 156 total matched before cross-day dedup), 2 row(s) written to D:\Projects\early-explore-jobs\venv\Scripts\output\2026-10-18\job_search_results.xlsx.
+2026-10-18 17:34:09,766 [INFO] Loaded 30 companies from config.
+2026-10-18 17:34:09,766 [INFO] Today's output folder: D:\Projects\early-explore-jobs\venv\Scripts\output\2026-10-18
+2026-10-18 17:34:10,612 [ERROR] [PhonePe] Failed to fetch (greenhouse) after 3 attempt(s): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true
+2026-10-18 17:34:10,612 [INFO] [PhonePe] Fetched 0 raw job(s) before filtering.
+2026-10-18 17:34:10,613 [WARNING] [PhonePe] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 17:34:10,613 [INFO] [PhonePe] 0 job(s) matched all filters.
+2026-10-18 17:34:11,046 [WARNING] [Barclays] No known Radancy template matched — first 400 chars of 'results': '\r\n\r\n    <div id="search-results" class="py-1 search-results--section" data-keywords="backend" data-location="" data-distance="50" data-latitude="" data-longitude="" data-show-radius="False" data-total-results="33" data-total-job-results="33" data-total-pages="1" data-current-page="2" data-records-per-page="50" data-active-facet-id="0" data-custom-facet-name="" data-facet-term="" data-facet-type="0'
+2026-10-18 17:34:11,195 [INFO] [Mastercard] Phenom site reports 1119 total openings company-wide; pulling a best-effort keyword-scoped sample, not the full set.
+2026-10-18 17:34:12,899 [INFO] [Cohesity] Fetched 157 raw job(s) before filtering.
+2026-10-18 17:34:14,577 [INFO] [BP] Fetched 30 raw job(s) before filtering.
+2026-10-18 17:34:15,331 [WARNING] [Citi] No known Radancy template matched — first 400 chars of 'results': '\r\n\r\n    <section id="search-results" data-keywords="backend" data-location="" data-distance="50" data-latitude="" data-longitude="" data-show-radius="False" data-total-results="235" data-total-job-results="235" data-total-pages="5" data-current-page="6" data-records-per-page="50" data-active-facet-id="0" data-custom-facet-name="" data-facet-term="" data-facet-type="0" data-search-results-module-na'
+2026-10-18 17:34:18,079 [INFO] [Cohesity] 4 job(s) matched all filters.
+2026-10-18 17:34:19,323 [INFO] [NICE] Fetched 181 raw job(s) before filtering.
+2026-10-18 17:34:19,325 [INFO] [NICE] 0 job(s) matched all filters.
+2026-10-18 17:34:19,576 [INFO] [SAP] Fetched 0 raw job(s) before filtering.
+2026-10-18 17:34:19,576 [WARNING] [SAP] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 17:34:19,577 [INFO] [SAP] 0 job(s) matched all filters.
+2026-10-18 17:34:20,079 [ERROR] [DoorDash] Failed to fetch (doordash) after 3 attempt(s): 403 Client Error: Forbidden for url: https://careersatdoordash.com/job-search/?keyword=&location=India&spage=1
+2026-10-18 17:34:20,080 [INFO] [DoorDash] Fetched 0 raw job(s) before filtering.
+2026-10-18 17:34:20,080 [WARNING] [DoorDash] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 17:34:20,080 [INFO] [DoorDash] 0 job(s) matched all filters.
+2026-10-18 17:34:20,127 [INFO] [Mastercard] Fetched 160 raw job(s) before filtering.
+2026-10-18 17:34:20,129 [INFO] [Mastercard] 28 job(s) matched all filters.
+2026-10-18 17:34:22,725 [INFO] [Barclays] Fetched 300 raw job(s) before filtering.
+2026-10-18 17:34:23,704 [ERROR] [UBS] UBS search POST failed (500 Server Error: Internal Server Error for url: https://jobs.ubs.com/TgNewUI/Search/Ajax/MatchedJobs). This site requires an 'RFT' anti-bot header this script cannot compute (see fetch_ubs_brassring docstring) -- likely needs a real browser to solve, not a header tweak.
+2026-10-18 17:34:23,707 [INFO] [UBS] Fetched 0 raw job(s) before filtering.
+2026-10-18 17:34:23,707 [WARNING] [UBS] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 17:34:23,707 [INFO] [UBS] 0 job(s) matched all filters.
+2026-10-18 17:34:26,709 [INFO] [Barclays] 6 job(s) matched all filters.
+2026-10-18 17:34:27,312 [INFO] [BP] 4 job(s) matched all filters.
+2026-10-18 17:34:28,134 [ERROR] [Microsoft] Failed to fetch (eightfold) after 3 attempt(s): 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=India&start=0&sort_by=distance&filter_include_remote=1
+2026-10-18 17:34:28,134 [INFO] [Microsoft] Fetched 0 raw job(s) before filtering.
+2026-10-18 17:34:28,136 [WARNING] [Microsoft] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-18 17:34:28,138 [INFO] [Microsoft] 0 job(s) matched all filters.
+2026-10-18 17:34:29,078 [INFO] [Google] Page 1 returned identical results to the previous page -- &page= pagination isn't supported here, stopping.
+2026-10-18 17:34:29,081 [INFO] [Google] Fetched 20 raw job(s) before filtering.
+2026-10-18 17:34:29,081 [INFO] [Google] 1 job(s) matched all filters.
+2026-10-18 17:34:29,869 [INFO] [Addepar] Fetched 112 raw job(s) before filtering.
+2026-10-18 17:34:29,869 [INFO] [Addepar] 0 job(s) matched all filters.
+2026-10-18 17:34:30,754 [WARNING] [BlackRock] No known Radancy template matched — first 400 chars of 'results': '\r\n\r\n    <section id="search-results" data-keywords="backend" data-location="" data-distance="50" data-latitude="" data-longitude="" data-show-radius="False" data-total-results="12" data-total-job-results="12" data-total-pages="1" data-current-page="2" data-records-per-page="50" data-active-facet-id="0" data-custom-facet-name="" data-facet-term="" data-facet-type="0" data-search-results-module-name'
+2026-10-18 17:34:30,756 [INFO] [Razorpay] Fetched 25 raw job(s) before filtering.
+2026-10-18 17:34:30,758 [INFO] [Razorpay] 0 job(s) matched all filters.
+2026-10-18 17:34:34,421 [INFO] [Paytm] Fetched 182 raw job(s) before filtering.
+2026-10-18 17:34:34,423 [INFO] [Paytm] 0 job(s) matched all filters.
+2026-10-18 17:34:35,283 [INFO] [VMware] Fetched 6 raw job(s) before filtering.
+2026-10-18 17:34:35,283 [INFO] [VMware] 0 job(s) matched all filters.
+2026-10-18 17:34:38,269 [INFO] [Autodesk] Fetched 40 raw job(s) before filtering.
+2026-10-18 17:34:40,107 [INFO] [Autodesk] 2 job(s) matched all filters.
+2026-10-18 17:34:43,825 [INFO] [BlackRock] Fetched 114 raw job(s) before filtering.
+2026-10-18 17:34:45,759 [INFO] [BNY] Fetched 1382 raw job(s) before filtering.
+2026-10-18 17:34:48,707 [INFO] [Wells Fargo] Fetched 90 raw job(s) before filtering.
+2026-10-18 17:34:51,409 [INFO] [Nutanix] Fetched 267 raw job(s) before filtering.
+2026-10-18 17:34:51,869 [INFO] [BNY] 2 job(s) matched all filters.
+2026-10-18 17:34:53,917 [INFO] [Nutanix] 0 job(s) matched all filters.
+2026-10-18 17:34:54,068 [INFO] [Bank of America] Fetched 10 raw job(s) before filtering.
+2026-10-18 17:34:54,069 [INFO] [Bank of America] 0 job(s) matched all filters.
+2026-10-18 17:34:54,144 [INFO] [Citi] Fetched 1085 raw job(s) before filtering.
+2026-10-18 17:34:56,438 [INFO] [PayPal] Fetched 15 raw job(s) before filtering.
+2026-10-18 17:34:57,299 [INFO] [PayPal] 0 job(s) matched all filters.
+2026-10-18 17:34:58,050 [INFO] [BlackRock] 17 job(s) matched all filters.
+2026-10-18 17:34:58,143 [INFO] [Stripe] Fetched 681 raw job(s) before filtering.
+2026-10-18 17:35:01,316 [INFO] [Stripe] 1 job(s) matched all filters.
+2026-10-18 17:35:02,930 [INFO] [Wells Fargo] 9 job(s) matched all filters.
+2026-10-18 17:35:06,169 [INFO] [Deloitte] Fetched 150 raw job(s) before filtering.
+2026-10-18 17:35:07,446 [INFO] [Morgan Stanley] Fetched 98 raw job(s) before filtering.
+2026-10-18 17:35:09,393 [INFO] [Morgan Stanley] 2 job(s) matched all filters.
+2026-10-18 17:35:11,092 [INFO] [Oracle] Fetched 2360 raw job(s) before filtering.
+2026-10-18 17:35:11,097 [INFO] [Oracle] 0 job(s) matched all filters.
+2026-10-18 17:35:12,792 [INFO] [Deloitte] 0 job(s) matched all filters.
+2026-10-18 17:35:32,419 [INFO] [Deloitte South Asia] Fetched 806 raw job(s) before filtering.
+2026-10-18 17:35:37,420 [INFO] [Amazon] Fetched 2315 raw job(s) before filtering.
+2026-10-18 17:35:37,427 [INFO] [Amazon] 4 job(s) matched all filters.
+2026-10-18 17:35:48,189 [INFO] [Citi] 37 job(s) matched all filters.
+2026-10-18 17:36:45,878 [INFO] [JPMorgan Chase] Fetched 7250 raw job(s) before filtering.
+2026-10-18 17:36:49,184 [INFO] [Deloitte South Asia] 59 job(s) matched all filters.
+2026-10-18 17:37:14,489 [INFO] [JPMorgan Chase] 11 job(s) matched all filters.
+2026-10-18 17:37:14,524 [INFO] Skipped 186 job(s) already seen on a previous day.
+2026-10-18 17:37:14,589 [INFO] Done. 1 new matching job(s) this run (of 187 total matched before cross-day dedup), 1 row(s) written to D:\Projects\early-explore-jobs\venv\Scripts\output\2026-10-18\job_search_results.xlsx.

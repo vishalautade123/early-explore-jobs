@@ -103,15 +103,82 @@
     "ats": "google"
   },
   {
-    "_comment": "Microsoft Careers. Clean dedicated JSON search API -- verified against real captured traffic. Full descriptions fetched on-demand only for jobs that already pass the cheap filters (title/date/location), same pattern as Oracle Cloud.",
+    "_comment": "Microsoft Careers -- turns out this is actually Eightfold.ai underneath (confirmed once Morgan Stanley and PayPal HARs revealed the identical /api/pcsx/ endpoints), just white-labeled on Microsoft's own domain. Uses the shared fetch_eightfold(). Since apply.careers.microsoft.com isn't a *.eightfold.ai host, the 'domain' API param can't be auto-derived, so it's set explicitly here.",
     "name": "Microsoft",
     "url": "https://apply.careers.microsoft.com/careers?location=India",
-    "ats": "microsoft"
+    "ats": "eightfold",
+    "eightfold_domain": "microsoft.com"
   },
   {
     "_comment": "Deloitte South Asia -- a DIFFERENT platform from the 'Deloitte' entry above (that one is Oracle Taleo/usijobs). This one is SAP SuccessFactors, same platform as the SAP entry itself, just a different frontend template -- reuses fetch_sap directly, confirmed working against real captured traffic (same tr.data-row/a.jobTitle-link markup).",
     "name": "Deloitte South Asia",
     "url": "https://southasiacareers.deloitte.com/search/",
     "ats": "sap_successfactors"
+  },
+  {
+    "_comment": "BlackRock -- same Radancy/TalentBrew platform as Citi and Barclays (confirmed via live fetch: tbcdn.talentbrew.com, same jobs-search-analytics.prod.use1.radancy.net infra). Reuses fetch_radancy with zero new code. The bare /search-jobs entry point works standalone (354 total jobs company-wide at check time), same as Citi/Barclays' convention.",
+    "name": "BlackRock",
+    "url": "https://careers.blackrock.com/search-jobs",
+    "ats": "radancy"
+  },
+  {
+    "_comment": "Addepar uses Greenhouse directly (newer job-boards.greenhouse.io domain format, still hits the same public boards-api.greenhouse.io endpoint) -- fully supported, no caveats.",
+    "name": "Addepar",
+    "url": "https://job-boards.greenhouse.io/addepar1",
+    "ats": "greenhouse"
+  },
+  {
+    "_comment": "Razorpay uses Greenhouse directly -- fully supported, no caveats.",
+    "name": "Razorpay",
+    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited",
+    "ats": "greenhouse"
+  },
+  {
+    "_comment": "Paytm uses Lever directly -- fully supported, no caveats.",
+    "name": "Paytm",
+    "url": "https://jobs.lever.co/paytm",
+    "ats": "lever"
+  },
+  {
+    "_comment": "VMware, hosted on SmartRecruiters. Built against SmartRecruiters' OFFICIAL documented public Posting API (developers.smartrecruiters.com) -- company identifier confirmed against real captured traffic, but the actual API call itself was NOT captured live (HAR only had the page load), so field-level behavior is verified against the docs' example response, not a live VMware response. Test this one and watch scraper.log.",
+    "name": "VMware",
+    "url": "https://careers.smartrecruiters.com/Vmware2",
+    "ats": "smartrecruiters"
+  },
+  {
+    "_comment": "Autodesk, hosted on Workday. Uses the generic fetch_workday() -- verified against real captured traffic. This fetcher should work for ANY *.myworkdayjobs.com career site, not just Autodesk, since Workday standardizes the same /wday/cxs/{tenant}/{site}/jobs API across all tenants. No full description in the list response (Workday's job detail pages are JS-rendered), so experience filtering will mostly show 'Unknown' here.",
+    "name": "Autodesk",
+    "url": "https://autodesk.wd1.myworkdayjobs.com/Ext",
+    "ats": "workday"
+  },
+  {
+    "_comment": "Wells Fargo -- plain server-rendered HTML, verified against real captured traffic. No posted-date on listing cards.",
+    "name": "Wells Fargo",
+    "url": "https://www.wellsfargojobs.com/en/jobs/",
+    "ats": "wellsfargo"
+  },
+  {
+    "_comment": "Bank of America -- clean JSON API, verified against real captured traffic. Notable: has structured min/max years-of-experience fields (rare among integrated companies), though sampled values were mostly '0-0' (likely an unpopulated default rather than a real signal on most postings) -- still safe, since 0 passes the experience filter rather than wrongly excluding anyone.",
+    "name": "Bank of America",
+    "url": "https://careers.bankofamerica.com/en-us/job-search",
+    "ats": "bankofamerica"
+  },
+  {
+    "_comment": "Morgan Stanley, hosted directly on a *.eightfold.ai subdomain -- verified against real captured traffic. 'domain' API param auto-derived as 'morganstanley.com' from the hostname (no override needed here, unlike Microsoft).",
+    "name": "Morgan Stanley",
+    "url": "https://morganstanley.eightfold.ai/careers?location=India",
+    "ats": "eightfold"
+  },
+  {
+    "_comment": "PayPal, hosted directly on a *.eightfold.ai subdomain -- verified against real captured traffic. Same auto-derived domain param pattern as Morgan Stanley.",
+    "name": "PayPal",
+    "url": "https://paypal.eightfold.ai/careers?location=India",
+    "ats": "eightfold"
+  },
+  {
+    "_comment": "Stripe -- all jobs come from a single embedded Next.js data blob (__NEXT_DATA__), verified against real captured traffic (622 total jobs, 40 India-tagged at capture time). Actually hosted on Greenhouse underneath (has a greenhouseId field) but read directly from the embedded index rather than calling Greenhouse's API. No posted-date or description in this compact data -- experience filtering will show 'Unknown' for these.",
+    "name": "Stripe",
+    "url": "https://stripe.com/careers/search?locations=Asia+Pacific--India",
+    "ats": "stripe"
   }
 ]

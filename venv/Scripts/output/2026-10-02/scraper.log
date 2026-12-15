@@ -1,0 +1,319 @@
+2026-10-02 15:14:20,202 [INFO] Loaded 30 companies from config.
+2026-10-02 15:14:20,203 [INFO] Today's output folder: D:\Projects\early-explore-jobs\venv\Scripts\output\2026-10-02
+2026-10-02 15:14:20,260 [WARNING] [JPMorgan Chase] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:20,261 [WARNING] [Mastercard] Phenom page fetch failed for https://careers.mastercard.com/us/en/search-results: HTTPSConnectionPool(host='careers.mastercard.com', port=443): Max retries exceeded with url: /us/en/search-results (Caused by NameResolutionError("HTTPSConnection(host='careers.mastercard.com', port=443): Failed to resolve 'careers.mastercard.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:20,261 [WARNING] [Amazon] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:20,264 [WARNING] [PhonePe] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:20,265 [WARNING] [BP] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:20,265 [WARNING] [Oracle] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:20,271 [WARNING] [Cohesity] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:20,274 [INFO] [Mastercard] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:20,274 [WARNING] [SAP] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:20,275 [WARNING] [Barclays] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:20,278 [WARNING] [Citi] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:20,278 [WARNING] [Mastercard] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:20,279 [INFO] [Mastercard] 0 job(s) matched all filters.
+2026-10-02 15:14:20,282 [WARNING] [Nutanix] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:28,267 [WARNING] [JPMorgan Chase] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:28,273 [WARNING] [Amazon] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:28,278 [WARNING] [Oracle] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:28,281 [WARNING] [PhonePe] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:28,284 [WARNING] [BP] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:28,284 [WARNING] [Cohesity] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:28,285 [WARNING] [Barclays] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:28,286 [WARNING] [Citi] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:28,286 [WARNING] [SAP] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:28,287 [WARNING] [Nutanix] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:36,269 [ERROR] [JPMorgan Chase] Failed to fetch (oraclecloud) after 3 attempt(s): HTTPSConnectionPool(host='jpmc.fa.oraclecloud.com', port=443): Max retries exceeded with url: /hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1001,limit=200,offset=0 (Caused by NameResolutionError("HTTPSConnection(host='jpmc.fa.oraclecloud.com', port=443): Failed to resolve 'jpmc.fa.oraclecloud.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:36,269 [INFO] [JPMorgan Chase] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:36,269 [WARNING] [JPMorgan Chase] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:36,270 [INFO] [JPMorgan Chase] 0 job(s) matched all filters.
+2026-10-02 15:14:36,271 [WARNING] [NICE] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:36,275 [ERROR] [Amazon] Failed to fetch (amazon) after 3 attempt(s): HTTPSConnectionPool(host='www.amazon.jobs', port=443): Max retries exceeded with url: /en/search.json?loc_query=India&country=IND&offset=0&result_limit=100&sort=recent (Caused by NameResolutionError("HTTPSConnection(host='www.amazon.jobs', port=443): Failed to resolve 'www.amazon.jobs' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:36,275 [INFO] [Amazon] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:36,275 [WARNING] [Amazon] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:36,275 [INFO] [Amazon] 0 job(s) matched all filters.
+2026-10-02 15:14:36,277 [WARNING] [DoorDash] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:36,280 [ERROR] [Oracle] Failed to fetch (oraclecloud) after 3 attempt(s): HTTPSConnectionPool(host='careers.oracle.com', port=443): Max retries exceeded with url: /en/sites/jobsearch/jobs (Caused by NameResolutionError("HTTPSConnection(host='careers.oracle.com', port=443): Failed to resolve 'careers.oracle.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:36,280 [INFO] [Oracle] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:36,281 [WARNING] [Oracle] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:36,281 [INFO] [Oracle] 0 job(s) matched all filters.
+2026-10-02 15:14:36,282 [WARNING] [Deloitte] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:36,283 [ERROR] [PhonePe] Failed to fetch (greenhouse) after 3 attempt(s): HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/phonepe/jobs?content=true (Caused by NameResolutionError("HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boards-api.greenhouse.io' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:36,283 [INFO] [PhonePe] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:36,283 [WARNING] [PhonePe] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:36,284 [INFO] [PhonePe] 0 job(s) matched all filters.
+2026-10-02 15:14:36,285 [ERROR] [BP] Failed to fetch (bp_algolia) after 3 attempt(s): HTTPSConnectionPool(host='um59dwrpa1-dsn.algolia.net', port=443): Max retries exceeded with url: /1/indexes/*/queries (Caused by NameResolutionError("HTTPSConnection(host='um59dwrpa1-dsn.algolia.net', port=443): Failed to resolve 'um59dwrpa1-dsn.algolia.net' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:36,286 [INFO] [BP] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:36,286 [WARNING] [BP] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:36,287 [INFO] [BP] 0 job(s) matched all filters.
+2026-10-02 15:14:36,287 [WARNING] [UBS] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:36,287 [ERROR] [Cohesity] Failed to fetch (cohesity) after 3 attempt(s): HTTPSConnectionPool(host='www.cohesity.com', port=443): Max retries exceeded with url: /bin/cohesity/open-positions/ (Caused by NameResolutionError("HTTPSConnection(host='www.cohesity.com', port=443): Failed to resolve 'www.cohesity.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:36,291 [INFO] [Cohesity] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:36,291 [ERROR] [Nutanix] Failed to fetch (nutanix) after 3 attempt(s): HTTPSConnectionPool(host='careers.nutanix.com', port=443): Max retries exceeded with url: /en/jobs/?search=backend&page=1&origin=global (Caused by NameResolutionError("HTTPSConnection(host='careers.nutanix.com', port=443): Failed to resolve 'careers.nutanix.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:36,291 [ERROR] [SAP] Failed to fetch (sap_successfactors) after 3 attempt(s): HTTPSConnectionPool(host='jobs.sap.com', port=443): Max retries exceeded with url: /search/?q=backend&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caused by NameResolutionError("HTTPSConnection(host='jobs.sap.com', port=443): Failed to resolve 'jobs.sap.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:36,292 [WARNING] [Cohesity] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:36,292 [ERROR] [Citi] Failed to fetch (radancy) after 3 attempt(s): HTTPSConnectionPool(host='jobs.citi.com', port=443): Max retries exceeded with url: /search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&TotalContentResults=&Distance=50&RadiusUnitType=0&Keywords=backend&Location=&ShowRadius=False&IsPagination=False&CustomFacetName=&FacetTerm=&FacetType=0&SearchResultsModuleName=Search+Results&SearchFiltersModuleName=Search+Filters&SortCriteria=5&SortDirection=1&SearchType=5&PostalCode=&ResultsType=0&fc=&fl=&fcf=&afc=&afl=&afcf=&TotalContentPages=NaN (Caused by NameResolutionError("HTTPSConnection(host='jobs.citi.com', port=443): Failed to resolve 'jobs.citi.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:36,292 [INFO] [Cohesity] 0 job(s) matched all filters.
+2026-10-02 15:14:36,292 [WARNING] [BNY] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:36,293 [ERROR] [Barclays] Failed to fetch (radancy) after 3 attempt(s): HTTPSConnectionPool(host='search.jobs.barclays', port=443): Max retries exceeded with url: /search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&TotalContentResults=&Distance=50&RadiusUnitType=0&Keywords=backend&Location=&ShowRadius=False&IsPagination=False&CustomFacetName=&FacetTerm=&FacetType=0&SearchResultsModuleName=Search+Results&SearchFiltersModuleName=Search+Filters&SortCriteria=5&SortDirection=1&SearchType=5&PostalCode=&ResultsType=0&fc=&fl=&fcf=&afc=&afl=&afcf=&TotalContentPages=NaN (Caused by NameResolutionError("HTTPSConnection(host='search.jobs.barclays', port=443): Failed to resolve 'search.jobs.barclays' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:36,293 [INFO] [SAP] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:36,293 [INFO] [Nutanix] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:36,293 [WARNING] [SAP] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:36,293 [INFO] [Citi] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:36,293 [INFO] [Barclays] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:36,294 [WARNING] [Nutanix] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:36,294 [INFO] [SAP] 0 job(s) matched all filters.
+2026-10-02 15:14:36,294 [WARNING] [Microsoft] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-02 15:14:36,295 [INFO] [Microsoft] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:36,295 [WARNING] [Google] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:36,295 [INFO] [Nutanix] 0 job(s) matched all filters.
+2026-10-02 15:14:36,295 [WARNING] [Citi] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:36,295 [WARNING] [Barclays] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:36,295 [WARNING] [Microsoft] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:36,296 [INFO] [Citi] 0 job(s) matched all filters.
+2026-10-02 15:14:36,297 [INFO] [Microsoft] 0 job(s) matched all filters.
+2026-10-02 15:14:36,298 [INFO] [Barclays] 0 job(s) matched all filters.
+2026-10-02 15:14:36,298 [WARNING] [Deloitte South Asia] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:36,298 [WARNING] [BlackRock] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:36,300 [WARNING] [Addepar] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:36,300 [WARNING] [Razorpay] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:44,273 [WARNING] [NICE] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:44,279 [WARNING] [DoorDash] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:44,284 [WARNING] [Deloitte] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:44,291 [WARNING] [UBS] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:44,294 [WARNING] [BNY] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:44,304 [WARNING] [Razorpay] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:44,304 [WARNING] [Google] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:44,305 [WARNING] [BlackRock] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:44,306 [WARNING] [Addepar] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:44,306 [WARNING] [Deloitte South Asia] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:14:52,279 [ERROR] [NICE] Failed to fetch (greenhouse) after 3 attempt(s): HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/nice/jobs?content=true (Caused by NameResolutionError("HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boards-api.greenhouse.io' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:52,280 [INFO] [NICE] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,280 [WARNING] [NICE] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,281 [INFO] [NICE] 0 job(s) matched all filters.
+2026-10-02 15:14:52,283 [ERROR] [DoorDash] Failed to fetch (doordash) after 3 attempt(s): HTTPSConnectionPool(host='careersatdoordash.com', port=443): Max retries exceeded with url: /job-search/?keyword=&location=India&spage=1 (Caused by NameResolutionError("HTTPSConnection(host='careersatdoordash.com', port=443): Failed to resolve 'careersatdoordash.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:52,284 [INFO] [DoorDash] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,285 [WARNING] [DoorDash] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,286 [INFO] [DoorDash] 0 job(s) matched all filters.
+2026-10-02 15:14:52,287 [WARNING] [VMware] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-02 15:14:52,287 [ERROR] [Deloitte] Failed to fetch (deloitte) after 3 attempt(s): HTTPSConnectionPool(host='usijobs.deloitte.com', port=443): Max retries exceeded with url: /en_US/careersUSI/SearchJobs/India?listFilterMode=1&jobSort=relevancy&jobRecordsPerPage=10&jobOffset=0 (Caused by NameResolutionError("HTTPSConnection(host='usijobs.deloitte.com', port=443): Failed to resolve 'usijobs.deloitte.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:52,287 [INFO] [VMware] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,287 [WARNING] [Paytm] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 15:14:52,288 [WARNING] [VMware] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,288 [INFO] [VMware] 0 job(s) matched all filters.
+2026-10-02 15:14:52,288 [INFO] [Deloitte] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,288 [WARNING] [Deloitte] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,288 [WARNING] [Autodesk] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-02 15:14:52,289 [INFO] [Deloitte] 0 job(s) matched all filters.
+2026-10-02 15:14:52,289 [WARNING] [Wells Fargo] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-02 15:14:52,289 [INFO] [Wells Fargo] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,289 [WARNING] [Wells Fargo] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,289 [INFO] [Wells Fargo] 0 job(s) matched all filters.
+2026-10-02 15:14:52,289 [WARNING] [Bank of America] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-02 15:14:52,290 [INFO] [Bank of America] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,290 [WARNING] [Bank of America] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,290 [INFO] [Autodesk] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,290 [WARNING] [Autodesk] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,290 [INFO] [Autodesk] 0 job(s) matched all filters.
+2026-10-02 15:14:52,290 [WARNING] [Morgan Stanley] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-02 15:14:52,291 [INFO] [Morgan Stanley] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,291 [INFO] [Bank of America] 0 job(s) matched all filters.
+2026-10-02 15:14:52,291 [WARNING] [PayPal] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-02 15:14:52,291 [WARNING] [Morgan Stanley] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,291 [INFO] [Morgan Stanley] 0 job(s) matched all filters.
+2026-10-02 15:14:52,292 [WARNING] [Stripe] Using generic fallback — verify results manually, this ATS type often needs custom selectors.
+2026-10-02 15:14:52,292 [INFO] [Stripe] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,292 [WARNING] [Stripe] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,292 [INFO] [Stripe] 0 job(s) matched all filters.
+2026-10-02 15:14:52,293 [INFO] [PayPal] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,294 [WARNING] [PayPal] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,294 [ERROR] [UBS] Failed to fetch (ubs_brassring) after 3 attempt(s): HTTPSConnectionPool(host='jobs.ubs.com', port=443): Max retries exceeded with url: /TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=searchResults&SearchType=linkquery&LinkID=15231 (Caused by NameResolutionError("HTTPSConnection(host='jobs.ubs.com', port=443): Failed to resolve 'jobs.ubs.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:52,294 [INFO] [PayPal] 0 job(s) matched all filters.
+2026-10-02 15:14:52,294 [INFO] [UBS] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,294 [WARNING] [UBS] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,295 [INFO] [UBS] 0 job(s) matched all filters.
+2026-10-02 15:14:52,296 [ERROR] [BNY] Failed to fetch (oraclecloud) after 3 attempt(s): HTTPSConnectionPool(host='eofe.fa.us2.oraclecloud.com', port=443): Max retries exceeded with url: /hcmUI/CandidateExperience/en/sites/BNY-Careers/jobs (Caused by NameResolutionError("HTTPSConnection(host='eofe.fa.us2.oraclecloud.com', port=443): Failed to resolve 'eofe.fa.us2.oraclecloud.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:52,297 [INFO] [BNY] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,297 [WARNING] [BNY] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,297 [INFO] [BNY] 0 job(s) matched all filters.
+2026-10-02 15:14:52,307 [ERROR] [Razorpay] Failed to fetch (greenhouse) after 3 attempt(s): HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/razorpaysoftwareprivatelimited/jobs?content=true (Caused by NameResolutionError("HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boards-api.greenhouse.io' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:52,308 [INFO] [Razorpay] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,309 [WARNING] [Razorpay] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,309 [ERROR] [BlackRock] Failed to fetch (radancy) after 3 attempt(s): HTTPSConnectionPool(host='careers.blackrock.com', port=443): Max retries exceeded with url: /search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&TotalContentResults=&Distance=50&RadiusUnitType=0&Keywords=backend&Location=&ShowRadius=False&IsPagination=False&CustomFacetName=&FacetTerm=&FacetType=0&SearchResultsModuleName=Search+Results&SearchFiltersModuleName=Search+Filters&SortCriteria=5&SortDirection=1&SearchType=5&PostalCode=&ResultsType=0&fc=&fl=&fcf=&afc=&afl=&afcf=&TotalContentPages=NaN (Caused by NameResolutionError("HTTPSConnection(host='careers.blackrock.com', port=443): Failed to resolve 'careers.blackrock.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:52,310 [INFO] [Razorpay] 0 job(s) matched all filters.
+2026-10-02 15:14:52,310 [ERROR] [Deloitte South Asia] Failed to fetch (sap_successfactors) after 3 attempt(s): HTTPSConnectionPool(host='southasiacareers.deloitte.com', port=443): Max retries exceeded with url: /search/?q=backend&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caused by NameResolutionError("HTTPSConnection(host='southasiacareers.deloitte.com', port=443): Failed to resolve 'southasiacareers.deloitte.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:52,311 [ERROR] [Google] Failed to fetch (google) after 3 attempt(s): HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /about/careers/applications/jobs/results/?location=India&hl=en-GB (Caused by NameResolutionError("HTTPSConnection(host='www.google.com', port=443): Failed to resolve 'www.google.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:52,311 [INFO] [Google] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,311 [ERROR] [Addepar] Failed to fetch (greenhouse) after 3 attempt(s): HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/addepar1/jobs?content=true (Caused by NameResolutionError("HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boards-api.greenhouse.io' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:14:52,311 [INFO] [BlackRock] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,311 [INFO] [Deloitte South Asia] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,311 [WARNING] [Google] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,311 [WARNING] [Deloitte South Asia] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,312 [INFO] [Google] 0 job(s) matched all filters.
+2026-10-02 15:14:52,312 [INFO] [Addepar] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:14:52,312 [WARNING] [BlackRock] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,312 [INFO] [Deloitte South Asia] 0 job(s) matched all filters.
+2026-10-02 15:14:52,312 [WARNING] [Addepar] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:14:52,312 [INFO] [BlackRock] 0 job(s) matched all filters.
+2026-10-02 15:14:52,312 [INFO] [Addepar] 0 job(s) matched all filters.
+2026-10-02 15:15:00,290 [WARNING] [Paytm] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 15:15:08,292 [ERROR] [Paytm] Failed to fetch (lever) after 3 attempt(s): HTTPSConnectionPool(host='api.lever.co', port=443): Max retries exceeded with url: /v0/postings/paytm?mode=json (Caused by NameResolutionError("HTTPSConnection(host='api.lever.co', port=443): Failed to resolve 'api.lever.co' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 15:15:08,292 [INFO] [Paytm] Fetched 0 raw job(s) before filtering.
+2026-10-02 15:15:08,292 [WARNING] [Paytm] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 15:15:08,292 [INFO] [Paytm] 0 job(s) matched all filters.
+2026-10-02 15:15:08,341 [INFO] Done. 0 new matching job(s) this run (of 0 total matched before cross-day dedup), 0 row(s) written to D:\Projects\early-explore-jobs\venv\Scripts\output\2026-10-02\job_search_results.xlsx.
+2026-10-02 17:41:04,899 [INFO] Loaded 30 companies from config.
+2026-10-02 17:41:04,899 [INFO] Today's output folder: D:\Projects\early-explore-jobs\venv\Scripts\output\2026-10-02
+2026-10-02 17:41:04,909 [WARNING] [JPMorgan Chase] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:04,909 [WARNING] [PhonePe] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:04,910 [WARNING] [Barclays] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:04,910 [WARNING] [Oracle] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:04,911 [WARNING] [Mastercard] Phenom page fetch failed for https://careers.mastercard.com/us/en/search-results: HTTPSConnectionPool(host='careers.mastercard.com', port=443): Max retries exceeded with url: /us/en/search-results (Caused by NameResolutionError("HTTPSConnection(host='careers.mastercard.com', port=443): Failed to resolve 'careers.mastercard.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 17:41:04,913 [WARNING] [SAP] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:04,912 [WARNING] [Cohesity] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:04,913 [INFO] [Mastercard] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:04,913 [WARNING] [BP] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:04,913 [WARNING] [Citi] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:04,914 [WARNING] [Amazon] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:04,914 [WARNING] [Mastercard] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:04,914 [INFO] [Mastercard] 0 job(s) matched all filters.
+2026-10-02 17:41:04,915 [WARNING] [Nutanix] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:12,919 [WARNING] [Barclays] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 17:41:12,920 [WARNING] [Oracle] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 17:41:12,920 [WARNING] [JPMorgan Chase] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 17:41:12,920 [WARNING] [PhonePe] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 17:41:12,922 [WARNING] [BP] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 17:41:12,923 [WARNING] [Amazon] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 17:41:12,923 [WARNING] [SAP] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 17:41:12,923 [WARNING] [Cohesity] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 17:41:12,924 [WARNING] [Nutanix] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 17:41:12,924 [WARNING] [Citi] ConnectionError, retrying (2/2) in 8s...
+2026-10-02 17:41:20,922 [ERROR] [Barclays] Failed to fetch (radancy) after 3 attempt(s): HTTPSConnectionPool(host='search.jobs.barclays', port=443): Max retries exceeded with url: /search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&TotalContentResults=&Distance=50&RadiusUnitType=0&Keywords=backend&Location=&ShowRadius=False&IsPagination=False&CustomFacetName=&FacetTerm=&FacetType=0&SearchResultsModuleName=Search+Results&SearchFiltersModuleName=Search+Filters&SortCriteria=5&SortDirection=1&SearchType=5&PostalCode=&ResultsType=0&fc=&fl=&fcf=&afc=&afl=&afcf=&TotalContentPages=NaN (Caused by NameResolutionError("HTTPSConnection(host='search.jobs.barclays', port=443): Failed to resolve 'search.jobs.barclays' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 17:41:20,925 [INFO] [Barclays] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:20,929 [ERROR] [Oracle] Failed to fetch (oraclecloud) after 3 attempt(s): HTTPSConnectionPool(host='careers.oracle.com', port=443): Max retries exceeded with url: /en/sites/jobsearch/jobs (Caused by NameResolutionError("HTTPSConnection(host='careers.oracle.com', port=443): Failed to resolve 'careers.oracle.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 17:41:20,934 [ERROR] [BP] Failed to fetch (bp_algolia) after 3 attempt(s): HTTPSConnectionPool(host='um59dwrpa1-dsn.algolia.net', port=443): Max retries exceeded with url: /1/indexes/*/queries (Caused by NameResolutionError("HTTPSConnection(host='um59dwrpa1-dsn.algolia.net', port=443): Failed to resolve 'um59dwrpa1-dsn.algolia.net' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 17:41:20,934 [ERROR] [SAP] Failed to fetch (sap_successfactors) after 3 attempt(s): HTTPSConnectionPool(host='jobs.sap.com', port=443): Max retries exceeded with url: /search/?q=backend&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caused by NameResolutionError("HTTPSConnection(host='jobs.sap.com', port=443): Failed to resolve 'jobs.sap.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 17:41:20,935 [WARNING] [Barclays] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:20,935 [ERROR] [Citi] Failed to fetch (radancy) after 3 attempt(s): HTTPSConnectionPool(host='jobs.citi.com', port=443): Max retries exceeded with url: /search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&TotalContentResults=&Distance=50&RadiusUnitType=0&Keywords=backend&Location=&ShowRadius=False&IsPagination=False&CustomFacetName=&FacetTerm=&FacetType=0&SearchResultsModuleName=Search+Results&SearchFiltersModuleName=Search+Filters&SortCriteria=5&SortDirection=1&SearchType=5&PostalCode=&ResultsType=0&fc=&fl=&fcf=&afc=&afl=&afcf=&TotalContentPages=NaN (Caused by NameResolutionError("HTTPSConnection(host='jobs.citi.com', port=443): Failed to resolve 'jobs.citi.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 17:41:20,935 [ERROR] [PhonePe] Failed to fetch (greenhouse) after 3 attempt(s): HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/phonepe/jobs?content=true (Caused by NameResolutionError("HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boards-api.greenhouse.io' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 17:41:20,936 [ERROR] [JPMorgan Chase] Failed to fetch (oraclecloud) after 3 attempt(s): HTTPSConnectionPool(host='jpmc.fa.oraclecloud.com', port=443): Max retries exceeded with url: /hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1001,limit=200,offset=0 (Caused by NameResolutionError("HTTPSConnection(host='jpmc.fa.oraclecloud.com', port=443): Failed to resolve 'jpmc.fa.oraclecloud.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 17:41:20,936 [ERROR] [Cohesity] Failed to fetch (cohesity) after 3 attempt(s): HTTPSConnectionPool(host='www.cohesity.com', port=443): Max retries exceeded with url: /bin/cohesity/open-positions/ (Caused by NameResolutionError("HTTPSConnection(host='www.cohesity.com', port=443): Failed to resolve 'www.cohesity.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 17:41:20,936 [INFO] [Oracle] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:20,937 [ERROR] [Nutanix] Failed to fetch (nutanix) after 3 attempt(s): HTTPSConnectionPool(host='careers.nutanix.com', port=443): Max retries exceeded with url: /en/jobs/?search=backend&page=1&origin=global (Caused by NameResolutionError("HTTPSConnection(host='careers.nutanix.com', port=443): Failed to resolve 'careers.nutanix.com' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 17:41:20,937 [INFO] [BP] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:20,937 [INFO] [SAP] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:20,937 [ERROR] [Amazon] Failed to fetch (amazon) after 3 attempt(s): HTTPSConnectionPool(host='www.amazon.jobs', port=443): Max retries exceeded with url: /en/search.json?loc_query=India&country=IND&offset=0&result_limit=100&sort=recent (Caused by NameResolutionError("HTTPSConnection(host='www.amazon.jobs', port=443): Failed to resolve 'www.amazon.jobs' ([Errno 11001] getaddrinfo failed)"))
+2026-10-02 17:41:20,938 [INFO] [Barclays] 0 job(s) matched all filters.
+2026-10-02 17:41:20,938 [INFO] [Citi] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:20,938 [INFO] [PhonePe] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:20,938 [INFO] [JPMorgan Chase] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:20,938 [INFO] [Cohesity] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:20,938 [WARNING] [Oracle] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:20,938 [INFO] [Nutanix] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:20,939 [WARNING] [BP] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:20,939 [WARNING] [SAP] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:20,939 [INFO] [Amazon] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:20,940 [WARNING] [Citi] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:20,940 [WARNING] [PhonePe] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:20,940 [WARNING] [JPMorgan Chase] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:20,941 [WARNING] [Cohesity] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:20,941 [WARNING] [NICE] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:20,941 [INFO] [Oracle] 0 job(s) matched all filters.
+2026-10-02 17:41:20,941 [WARNING] [Nutanix] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:20,942 [INFO] [BP] 0 job(s) matched all filters.
+2026-10-02 17:41:20,942 [INFO] [SAP] 0 job(s) matched all filters.
+2026-10-02 17:41:20,942 [WARNING] [Amazon] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:20,942 [INFO] [Citi] 0 job(s) matched all filters.
+2026-10-02 17:41:20,942 [INFO] [PhonePe] 0 job(s) matched all filters.
+2026-10-02 17:41:20,942 [INFO] [JPMorgan Chase] 0 job(s) matched all filters.
+2026-10-02 17:41:20,942 [INFO] [Cohesity] 0 job(s) matched all filters.
+2026-10-02 17:41:20,943 [INFO] [Nutanix] 0 job(s) matched all filters.
+2026-10-02 17:41:20,947 [WARNING] [DoorDash] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:20,948 [WARNING] [Deloitte] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:20,948 [INFO] [Amazon] 0 job(s) matched all filters.
+2026-10-02 17:41:20,950 [WARNING] [UBS] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:20,951 [WARNING] [Google] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:20,953 [WARNING] [BNY] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:20,955 [WARNING] [Microsoft] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:20,955 [WARNING] [Deloitte South Asia] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:20,958 [WARNING] [Addepar] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:20,958 [WARNING] [BlackRock] ConnectionError, retrying (1/2) in 8s...
+2026-10-02 17:41:43,698 [INFO] Loaded 30 companies from config.
+2026-10-02 17:41:43,699 [INFO] Today's output folder: D:\Projects\early-explore-jobs\venv\Scripts\output\2026-10-02
+2026-10-02 17:41:44,800 [ERROR] [PhonePe] Failed to fetch (greenhouse) after 3 attempt(s): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true
+2026-10-02 17:41:44,800 [INFO] [PhonePe] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:44,801 [WARNING] [PhonePe] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:44,801 [INFO] [PhonePe] 0 job(s) matched all filters.
+2026-10-02 17:41:46,061 [INFO] [Mastercard] Phenom site reports 1083 total openings company-wide; pulling a best-effort keyword-scoped sample, not the full set.
+2026-10-02 17:41:47,066 [WARNING] [Barclays] No known Radancy template matched — first 400 chars of 'results': '\r\n\r\n    <div id="search-results" class="py-1 search-results--section" data-keywords="backend" data-location="" data-distance="50" data-latitude="" data-longitude="" data-show-radius="False" data-total-results="36" data-total-job-results="36" data-total-pages="1" data-current-page="2" data-records-per-page="50" data-active-facet-id="0" data-custom-facet-name="" data-facet-term="" data-facet-type="0'
+2026-10-02 17:41:48,004 [INFO] [BP] Fetched 33 raw job(s) before filtering.
+2026-10-02 17:41:48,417 [INFO] [Cohesity] Fetched 168 raw job(s) before filtering.
+2026-10-02 17:41:50,199 [INFO] [BP] 1 job(s) matched all filters.
+2026-10-02 17:41:51,367 [INFO] [NICE] Fetched 179 raw job(s) before filtering.
+2026-10-02 17:41:51,370 [INFO] [NICE] 1 job(s) matched all filters.
+2026-10-02 17:41:52,336 [ERROR] [DoorDash] Failed to fetch (doordash) after 3 attempt(s): 403 Client Error: Forbidden for url: https://careersatdoordash.com/job-search/?keyword=&location=India&spage=1
+2026-10-02 17:41:52,337 [INFO] [DoorDash] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:52,337 [WARNING] [DoorDash] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:52,337 [INFO] [DoorDash] 0 job(s) matched all filters.
+2026-10-02 17:41:52,794 [INFO] [SAP] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:52,794 [WARNING] [SAP] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:52,795 [INFO] [SAP] 0 job(s) matched all filters.
+2026-10-02 17:41:53,565 [WARNING] [Citi] No known Radancy template matched — first 400 chars of 'results': '\r\n\r\n    <section id="search-results" data-keywords="backend" data-location="" data-distance="50" data-latitude="" data-longitude="" data-show-radius="False" data-total-results="229" data-total-job-results="229" data-total-pages="5" data-current-page="6" data-records-per-page="50" data-active-facet-id="0" data-custom-facet-name="" data-facet-term="" data-facet-type="0" data-search-results-module-na'
+2026-10-02 17:41:56,247 [INFO] [Cohesity] 6 job(s) matched all filters.
+2026-10-02 17:41:56,746 [ERROR] [UBS] UBS search POST failed (500 Server Error: Internal Server Error for url: https://jobs.ubs.com/TgNewUI/Search/Ajax/MatchedJobs). This site requires an 'RFT' anti-bot header this script cannot compute (see fetch_ubs_brassring docstring) -- likely needs a real browser to solve, not a header tweak.
+2026-10-02 17:41:56,748 [INFO] [UBS] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:41:56,749 [WARNING] [UBS] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:41:56,749 [INFO] [UBS] 0 job(s) matched all filters.
+2026-10-02 17:41:59,141 [INFO] [Mastercard] Fetched 151 raw job(s) before filtering.
+2026-10-02 17:41:59,143 [INFO] [Mastercard] 26 job(s) matched all filters.
+2026-10-02 17:42:01,244 [INFO] [Google] Page 1 returned identical results to the previous page -- &page= pagination isn't supported here, stopping.
+2026-10-02 17:42:01,246 [INFO] [Google] Fetched 20 raw job(s) before filtering.
+2026-10-02 17:42:01,247 [INFO] [Google] 3 job(s) matched all filters.
+2026-10-02 17:42:09,629 [ERROR] [Microsoft] Failed to fetch (eightfold) after 3 attempt(s): 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=India&start=50&sort_by=distance&filter_include_remote=1
+2026-10-02 17:42:09,630 [INFO] [Microsoft] Fetched 0 raw job(s) before filtering.
+2026-10-02 17:42:09,630 [WARNING] [Microsoft] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-10-02 17:42:09,630 [INFO] [Microsoft] 0 job(s) matched all filters.
+2026-10-02 17:42:12,949 [WARNING] [BlackRock] No known Radancy template matched — first 400 chars of 'results': '\r\n\r\n    <section id="search-results" data-keywords="backend" data-location="" data-distance="50" data-latitude="" data-longitude="" data-show-radius="False" data-total-results="18" data-total-job-results="18" data-total-pages="1" data-current-page="2" data-records-per-page="50" data-active-facet-id="0" data-custom-facet-name="" data-facet-term="" data-facet-type="0" data-search-results-module-name'
+2026-10-02 17:42:17,907 [INFO] [Barclays] Fetched 348 raw job(s) before filtering.
+2026-10-02 17:42:23,726 [INFO] [BNY] Fetched 1365 raw job(s) before filtering.
+2026-10-02 17:42:28,218 [INFO] [BNY] 0 job(s) matched all filters.
+2026-10-02 17:42:29,332 [INFO] [Nutanix] Fetched 252 raw job(s) before filtering.
+2026-10-02 17:42:29,487 [INFO] [Addepar] Fetched 101 raw job(s) before filtering.
+2026-10-02 17:42:29,488 [INFO] [Addepar] 1 job(s) matched all filters.
+2026-10-02 17:42:30,535 [INFO] [Razorpay] Fetched 21 raw job(s) before filtering.
+2026-10-02 17:42:30,535 [INFO] [Razorpay] 0 job(s) matched all filters.
+2026-10-02 17:42:31,147 [INFO] [BlackRock] Fetched 120 raw job(s) before filtering.
+2026-10-02 17:42:32,086 [INFO] [Nutanix] 1 job(s) matched all filters.
+2026-10-02 17:42:33,326 [INFO] [VMware] Fetched 6 raw job(s) before filtering.
+2026-10-02 17:42:33,327 [INFO] [VMware] 0 job(s) matched all filters.
+2026-10-02 17:42:34,667 [INFO] [Barclays] 11 job(s) matched all filters.
+2026-10-02 17:42:34,698 [INFO] [Paytm] Fetched 174 raw job(s) before filtering.
+2026-10-02 17:42:34,699 [INFO] [Paytm] 0 job(s) matched all filters.
+2026-10-02 17:42:36,652 [INFO] [Bank of America] Fetched 10 raw job(s) before filtering.
+2026-10-02 17:42:36,652 [INFO] [Bank of America] 0 job(s) matched all filters.
+2026-10-02 17:42:36,753 [INFO] [Autodesk] Fetched 38 raw job(s) before filtering.
+2026-10-02 17:42:38,336 [INFO] [Autodesk] 1 job(s) matched all filters.
+2026-10-02 17:42:38,635 [INFO] [Deloitte] Fetched 150 raw job(s) before filtering.
+2026-10-02 17:42:39,963 [INFO] [PayPal] Fetched 10 raw job(s) before filtering.
+2026-10-02 17:42:39,963 [INFO] [PayPal] 0 job(s) matched all filters.
+2026-10-02 17:42:40,518 [INFO] [Deloitte] 0 job(s) matched all filters.
+2026-10-02 17:42:41,127 [INFO] [Stripe] Fetched 664 raw job(s) before filtering.
+2026-10-02 17:42:43,832 [INFO] [Stripe] 1 job(s) matched all filters.
+2026-10-02 17:42:44,441 [INFO] [Wells Fargo] Fetched 100 raw job(s) before filtering.
+2026-10-02 17:42:50,320 [INFO] [Oracle] Fetched 2241 raw job(s) before filtering.
+2026-10-02 17:42:50,327 [INFO] [Oracle] 0 job(s) matched all filters.
+2026-10-02 17:42:55,316 [INFO] [Morgan Stanley] Fetched 118 raw job(s) before filtering.
+2026-10-02 17:42:56,534 [INFO] [BlackRock] 13 job(s) matched all filters.
+2026-10-02 17:43:04,639 [INFO] [Deloitte South Asia] Fetched 788 raw job(s) before filtering.
+2026-10-02 17:43:07,012 [INFO] [Morgan Stanley] 4 job(s) matched all filters.
+2026-10-02 17:43:08,608 [INFO] [Wells Fargo] 14 job(s) matched all filters.
+2026-10-02 17:43:10,057 [INFO] [Amazon] Fetched 2360 raw job(s) before filtering.
+2026-10-02 17:43:10,065 [INFO] [Amazon] 10 job(s) matched all filters.
+2026-10-02 17:43:12,900 [INFO] [Citi] Fetched 1037 raw job(s) before filtering.
+2026-10-02 17:44:09,653 [INFO] [Citi] 28 job(s) matched all filters.
+2026-10-02 17:44:15,430 [INFO] [Deloitte South Asia] 49 job(s) matched all filters.
+2026-10-02 17:44:22,953 [INFO] [JPMorgan Chase] Fetched 7348 raw job(s) before filtering.
+2026-10-02 17:45:50,050 [INFO] [JPMorgan Chase] 27 job(s) matched all filters.
+2026-10-02 17:45:50,086 [INFO] Skipped 175 job(s) already seen on a previous day.
+2026-10-02 17:45:50,151 [INFO] Done. 22 new matching job(s) this run (of 197 total matched before cross-day dedup), 22 row(s) written to D:\Projects\early-explore-jobs\venv\Scripts\output\2026-10-02\job_search_results.xlsx.
