@@ -1,0 +1,9 @@
+2026-09-05 09:59:55,144 [INFO] Loaded 19 companies from config.
+2026-09-05 09:59:55,145 [INFO] Today's output folder: D:\Projects\early-explore-jobs\venv\Scripts\output\2026-09-05
+2026-09-05 09:59:57,707 [ERROR] [PhonePe] Failed to fetch (greenhouse) after 3 attempt(s): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true
+2026-09-05 09:59:57,707 [INFO] [PhonePe] Fetched 0 raw job(s) before filtering.
+2026-09-05 09:59:57,708 [WARNING] [PhonePe] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-09-05 09:59:57,708 [INFO] [PhonePe] 0 job(s) matched all filters.
+2026-09-05 09:59:59,217 [INFO] [Mastercard] Phenom site reports 1122 total openings company-wide; pulling a best-effort keyword-scoped sample, not the full set.
+2026-09-05 09:59:59,807 [INFO] [Cohesity] Fetched 156 raw job(s) before filtering.
+2026-09-05 10:00:02,278 [INFO] [BP] Fetched 31 raw job(s) before filtering.

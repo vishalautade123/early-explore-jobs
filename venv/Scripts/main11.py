@@ -52,7 +52,7 @@ LOG_FILE = TODAY_DIR / "scraper.log"
 # forever unless pruned; see prune_seen_jobs() if you want a rolling window.
 SEEN_JOBS_FILE = BASE_DIR / "seen_jobs.json"
 
-DAYS_THRESHOLD = 2
+DAYS_THRESHOLD = 10
 MAX_EXPERIENCE_YEARS = 4
 MAX_WORKERS = 10  # companies fetched concurrently; raise/lower to taste
 

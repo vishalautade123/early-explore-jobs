@@ -1,0 +1,200 @@
+2026-08-30 09:52:05,693 [INFO] Loaded 19 companies from config.
+2026-08-30 09:52:05,693 [INFO] Today's output folder: D:\Projects\early-explore-jobs\venv\Scripts\output\2026-08-30
+2026-08-30 09:52:06,552 [ERROR] [PhonePe] Failed to fetch (greenhouse) after 3 attempt(s): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true
+2026-08-30 09:52:06,553 [INFO] [PhonePe] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:52:06,553 [WARNING] [PhonePe] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:52:06,554 [INFO] [PhonePe] 0 job(s) matched all filters.
+2026-08-30 09:52:07,651 [INFO] [Mastercard] Phenom site reports 1090 total openings company-wide; pulling a best-effort keyword-scoped sample, not the full set.
+2026-08-30 09:52:09,568 [INFO] [Cohesity] Fetched 161 raw job(s) before filtering.
+2026-08-30 09:52:12,132 [INFO] [BP] Fetched 22 raw job(s) before filtering.
+2026-08-30 09:52:14,940 [INFO] [BP] 1 job(s) matched all filters.
+2026-08-30 09:52:17,401 [INFO] [NICE] Fetched 189 raw job(s) before filtering.
+2026-08-30 09:52:17,420 [INFO] [NICE] 5 job(s) matched all filters.
+2026-08-30 09:52:18,777 [ERROR] [DoorDash] Failed to fetch (doordash) after 3 attempt(s): 403 Client Error: Forbidden for url: https://careersatdoordash.com/job-search/?keyword=&location=India&spage=1
+2026-08-30 09:52:18,778 [INFO] [DoorDash] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:52:18,778 [WARNING] [DoorDash] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:52:18,778 [INFO] [DoorDash] 0 job(s) matched all filters.
+2026-08-30 09:52:19,905 [WARNING] [Deloitte] ConnectionError, retrying (1/2) in 8s...
+2026-08-30 09:52:19,940 [INFO] [Cohesity] 7 job(s) matched all filters.
+2026-08-30 09:52:19,944 [WARNING] [UBS] ConnectionError, retrying (1/2) in 8s...
+2026-08-30 09:52:20,027 [WARNING] [SAP] ConnectionError, retrying (1/2) in 8s...
+2026-08-30 09:52:20,090 [WARNING] [JPMorgan Chase] ConnectionError, retrying (1/2) in 8s...
+2026-08-30 09:52:51,712 [WARNING] [Amazon] ConnectionError, retrying (1/2) in 8s...
+2026-08-30 09:52:51,712 [WARNING] [Barclays] ReadTimeout, retrying (1/2) in 8s...
+2026-08-30 09:52:51,714 [WARNING] [Oracle] ReadTimeout, retrying (1/2) in 8s...
+2026-08-30 09:52:51,714 [WARNING] [Mastercard] Phenom page fetch failed for https://careers.mastercard.com/us/en/search-results?keywords=software%20engineer&size=50: HTTPSConnectionPool(host='careers.mastercard.com', port=443): Read timed out. (read timeout=20)
+2026-08-30 09:52:51,723 [WARNING] [Nutanix] ReadTimeout, retrying (1/2) in 8s...
+2026-08-30 09:52:51,726 [WARNING] [Citi] ConnectionError, retrying (1/2) in 8s...
+2026-08-30 09:52:51,733 [WARNING] [UBS] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:52:51,735 [WARNING] [Deloitte] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:52:51,735 [WARNING] [SAP] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:52:51,736 [WARNING] [JPMorgan Chase] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:52:52,228 [INFO] [Mastercard] Fetched 131 raw job(s) before filtering.
+2026-08-30 09:52:52,230 [INFO] [Mastercard] 10 job(s) matched all filters.
+2026-08-30 09:52:52,234 [WARNING] [BNY] ConnectionError, retrying (1/2) in 8s...
+2026-08-30 09:55:01,155 [WARNING] [Citi] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:55:30,214 [WARNING] [Barclays] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:55:30,215 [ERROR] [SAP] Failed to fetch (sap_successfactors) after 3 attempt(s): HTTPSConnectionPool(host='jobs.sap.com', port=443): Read timed out. (read timeout=20)
+2026-08-30 09:55:30,215 [WARNING] [BNY] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:55:30,216 [WARNING] [Nutanix] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:55:30,217 [INFO] [SAP] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:55:30,220 [WARNING] [SAP] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:55:30,221 [INFO] [SAP] 0 job(s) matched all filters.
+2026-08-30 09:55:30,245 [WARNING] [Google] ConnectionError, retrying (1/2) in 8s...
+2026-08-30 09:55:30,303 [WARNING] [Amazon] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:55:30,307 [WARNING] [Oracle] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:55:30,309 [ERROR] [UBS] Failed to fetch (ubs_brassring) after 3 attempt(s): ('Connection aborted.', ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None))
+2026-08-30 09:55:30,310 [INFO] [UBS] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:55:30,310 [WARNING] [UBS] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:55:30,311 [INFO] [UBS] 0 job(s) matched all filters.
+2026-08-30 09:55:30,314 [ERROR] [JPMorgan Chase] Failed to fetch (oraclecloud) after 3 attempt(s): ('Connection aborted.', ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None))
+2026-08-30 09:55:30,315 [INFO] [JPMorgan Chase] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:55:30,316 [ERROR] [Deloitte] Failed to fetch (deloitte) after 3 attempt(s): ('Connection aborted.', ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None))
+2026-08-30 09:55:30,317 [WARNING] [JPMorgan Chase] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:55:30,318 [INFO] [JPMorgan Chase] 0 job(s) matched all filters.
+2026-08-30 09:55:30,318 [WARNING] [Microsoft] ConnectionError, retrying (1/2) in 8s...
+2026-08-30 09:55:30,319 [INFO] [Deloitte] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:55:30,321 [WARNING] [Deloitte] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:55:30,322 [INFO] [Deloitte] 0 job(s) matched all filters.
+2026-08-30 09:55:30,325 [WARNING] [Deloitte South Asia] ConnectionError, retrying (1/2) in 8s...
+2026-08-30 09:56:00,252 [ERROR] [Amazon] Failed to fetch (amazon) after 3 attempt(s): HTTPSConnectionPool(host='www.amazon.jobs', port=443): Max retries exceeded with url: /en/search.json?loc_query=India&country=IND&offset=0&result_limit=100&sort=recent (Caused by NameResolutionError("HTTPSConnection(host='www.amazon.jobs', port=443): Failed to resolve 'www.amazon.jobs' ([Errno 11001] getaddrinfo failed)"))
+2026-08-30 09:56:00,253 [WARNING] [Google] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:56:00,253 [WARNING] [Deloitte South Asia] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:56:00,253 [ERROR] [Nutanix] Failed to fetch (nutanix) after 3 attempt(s): HTTPSConnectionPool(host='careers.nutanix.com', port=443): Max retries exceeded with url: /en/jobs/?search=backend&page=1&origin=global (Caused by NameResolutionError("HTTPSConnection(host='careers.nutanix.com', port=443): Failed to resolve 'careers.nutanix.com' ([Errno 11001] getaddrinfo failed)"))
+2026-08-30 09:56:00,254 [ERROR] [Barclays] Failed to fetch (radancy) after 3 attempt(s): HTTPSConnectionPool(host='search.jobs.barclays', port=443): Max retries exceeded with url: /search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&TotalContentResults=&Distance=50&RadiusUnitType=0&Keywords=backend&Location=&ShowRadius=False&IsPagination=False&CustomFacetName=&FacetTerm=&FacetType=0&SearchResultsModuleName=Search+Results&SearchFiltersModuleName=Search+Filters&SortCriteria=5&SortDirection=1&SearchType=5&PostalCode=&ResultsType=0&fc=&fl=&fcf=&afc=&afl=&afcf=&TotalContentPages=NaN (Caused by NameResolutionError("HTTPSConnection(host='search.jobs.barclays', port=443): Failed to resolve 'search.jobs.barclays' ([Errno 11001] getaddrinfo failed)"))
+2026-08-30 09:56:00,254 [ERROR] [Citi] Failed to fetch (radancy) after 3 attempt(s): HTTPSConnectionPool(host='jobs.citi.com', port=443): Max retries exceeded with url: /search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&TotalContentResults=&Distance=50&RadiusUnitType=0&Keywords=backend&Location=&ShowRadius=False&IsPagination=False&CustomFacetName=&FacetTerm=&FacetType=0&SearchResultsModuleName=Search+Results&SearchFiltersModuleName=Search+Filters&SortCriteria=5&SortDirection=1&SearchType=5&PostalCode=&ResultsType=0&fc=&fl=&fcf=&afc=&afl=&afcf=&TotalContentPages=NaN (Caused by NameResolutionError("HTTPSConnection(host='jobs.citi.com', port=443): Failed to resolve 'jobs.citi.com' ([Errno 11001] getaddrinfo failed)"))
+2026-08-30 09:56:00,254 [INFO] [Amazon] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:56:00,255 [ERROR] [BNY] Failed to fetch (oraclecloud) after 3 attempt(s): HTTPSConnectionPool(host='eofe.fa.us2.oraclecloud.com', port=443): Max retries exceeded with url: /hcmUI/CandidateExperience/en/sites/BNY-Careers/jobs (Caused by NameResolutionError("HTTPSConnection(host='eofe.fa.us2.oraclecloud.com', port=443): Failed to resolve 'eofe.fa.us2.oraclecloud.com' ([Errno 11001] getaddrinfo failed)"))
+2026-08-30 09:56:00,255 [WARNING] [Microsoft] ConnectionError, retrying (2/2) in 8s...
+2026-08-30 09:56:00,256 [ERROR] [Oracle] Failed to fetch (oraclecloud) after 3 attempt(s): HTTPSConnectionPool(host='careers.oracle.com', port=443): Max retries exceeded with url: /en/sites/jobsearch/jobs (Caused by NewConnectionError("HTTPSConnection(host='careers.oracle.com', port=443): Failed to establish a new connection: [WinError 10051] A socket operation was attempted to an unreachable network"))
+2026-08-30 09:56:00,258 [INFO] [Nutanix] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:56:00,257 [INFO] [Barclays] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:56:00,258 [WARNING] [Nutanix] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:56:00,258 [WARNING] [Amazon] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:56:00,259 [INFO] [BNY] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:56:00,259 [INFO] [Oracle] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:56:00,260 [INFO] [Citi] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:56:00,260 [WARNING] [Barclays] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:56:00,260 [INFO] [Nutanix] 0 job(s) matched all filters.
+2026-08-30 09:56:00,261 [INFO] [Amazon] 0 job(s) matched all filters.
+2026-08-30 09:56:00,261 [WARNING] [BNY] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:56:00,262 [WARNING] [Oracle] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:56:00,262 [WARNING] [Citi] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:56:00,262 [INFO] [Barclays] 0 job(s) matched all filters.
+2026-08-30 09:56:00,263 [INFO] [BNY] 0 job(s) matched all filters.
+2026-08-30 09:56:00,263 [INFO] [Oracle] 0 job(s) matched all filters.
+2026-08-30 09:56:00,264 [INFO] [Citi] 0 job(s) matched all filters.
+2026-08-30 09:56:44,339 [ERROR] [Microsoft] Failed to fetch (microsoft) after 3 attempt(s): ('Connection aborted.', ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None))
+2026-08-30 09:56:44,340 [INFO] [Microsoft] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:56:44,341 [WARNING] [Microsoft] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:56:44,341 [INFO] [Microsoft] 0 job(s) matched all filters.
+2026-08-30 09:56:44,369 [ERROR] [Google] Failed to fetch (google) after 3 attempt(s): ('Connection aborted.', ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None))
+2026-08-30 09:56:44,369 [INFO] [Google] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:56:44,370 [WARNING] [Google] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:56:44,370 [INFO] [Google] 0 job(s) matched all filters.
+2026-08-30 09:56:44,471 [ERROR] [Deloitte South Asia] Failed to fetch (sap_successfactors) after 3 attempt(s): ('Connection aborted.', ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None))
+2026-08-30 09:56:44,472 [INFO] [Deloitte South Asia] Fetched 0 raw job(s) before filtering.
+2026-08-30 09:56:44,472 [WARNING] [Deloitte South Asia] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 09:56:44,473 [INFO] [Deloitte South Asia] 0 job(s) matched all filters.
+2026-08-30 09:56:44,658 [INFO] Skipped 22 job(s) already seen on a previous day.
+2026-08-30 09:56:44,719 [INFO] Done. 1 new matching job(s) this run (of 23 total matched before cross-day dedup), 1 row(s) written to D:\Projects\early-explore-jobs\venv\Scripts\output\2026-08-30\job_search_results.xlsx.
+2026-08-30 16:14:25,685 [INFO] Loaded 19 companies from config.
+2026-08-30 16:14:25,685 [INFO] Today's output folder: D:\Projects\early-explore-jobs\venv\Scripts\output\2026-08-30
+2026-08-30 16:14:26,510 [ERROR] [PhonePe] Failed to fetch (greenhouse) after 3 attempt(s): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true
+2026-08-30 16:14:26,510 [INFO] [PhonePe] Fetched 0 raw job(s) before filtering.
+2026-08-30 16:14:26,511 [WARNING] [PhonePe] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 16:14:26,511 [INFO] [PhonePe] 0 job(s) matched all filters.
+2026-08-30 16:14:27,148 [INFO] [Mastercard] Phenom site reports 1090 total openings company-wide; pulling a best-effort keyword-scoped sample, not the full set.
+2026-08-30 16:14:28,320 [INFO] [Cohesity] Fetched 159 raw job(s) before filtering.
+2026-08-30 16:14:29,322 [INFO] [BP] Fetched 24 raw job(s) before filtering.
+2026-08-30 16:14:31,392 [INFO] [BP] 1 job(s) matched all filters.
+2026-08-30 16:14:32,427 [INFO] [NICE] Fetched 189 raw job(s) before filtering.
+2026-08-30 16:14:32,430 [INFO] [NICE] 5 job(s) matched all filters.
+2026-08-30 16:14:33,200 [ERROR] [DoorDash] Failed to fetch (doordash) after 3 attempt(s): 403 Client Error: Forbidden for url: https://careersatdoordash.com/job-search/?keyword=&location=India&spage=1
+2026-08-30 16:14:33,200 [INFO] [DoorDash] Fetched 0 raw job(s) before filtering.
+2026-08-30 16:14:33,200 [WARNING] [DoorDash] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 16:14:33,200 [INFO] [DoorDash] 0 job(s) matched all filters.
+2026-08-30 16:14:35,123 [INFO] [Mastercard] Fetched 139 raw job(s) before filtering.
+2026-08-30 16:14:35,123 [INFO] [Mastercard] 11 job(s) matched all filters.
+2026-08-30 16:14:35,497 [INFO] [Cohesity] 7 job(s) matched all filters.
+2026-08-30 16:14:38,193 [ERROR] [UBS] UBS search POST failed (500 Server Error: Internal Server Error for url: https://jobs.ubs.com/TgNewUI/Search/Ajax/MatchedJobs). This site requires an 'RFT' anti-bot header this script cannot compute (see fetch_ubs_brassring docstring) -- likely needs a real browser to solve, not a header tweak.
+2026-08-30 16:14:38,196 [INFO] [UBS] Fetched 0 raw job(s) before filtering.
+2026-08-30 16:14:38,196 [WARNING] [UBS] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 16:14:38,196 [INFO] [UBS] 0 job(s) matched all filters.
+2026-08-30 16:14:43,359 [INFO] [Google] Page 1 returned identical results to the previous page -- &page= pagination isn't supported here, stopping.
+2026-08-30 16:14:43,361 [INFO] [Google] Fetched 20 raw job(s) before filtering.
+2026-08-30 16:14:43,362 [INFO] [Google] 0 job(s) matched all filters.
+2026-08-30 16:14:59,032 [INFO] [Nutanix] Fetched 216 raw job(s) before filtering.
+2026-08-30 16:15:02,177 [INFO] [BNY] Fetched 1399 raw job(s) before filtering.
+2026-08-30 16:15:03,699 [INFO] [Nutanix] 3 job(s) matched all filters.
+2026-08-30 16:15:04,105 [INFO] [BNY] 1 job(s) matched all filters.
+2026-08-30 16:15:09,693 [INFO] [Barclays] Fetched 547 raw job(s) before filtering.
+2026-08-30 16:15:14,184 [INFO] [Deloitte] Fetched 150 raw job(s) before filtering.
+2026-08-30 16:15:16,102 [INFO] [Barclays] 7 job(s) matched all filters.
+2026-08-30 16:15:18,639 [INFO] [Deloitte] 1 job(s) matched all filters.
+2026-08-30 16:15:31,001 [INFO] [Oracle] Fetched 2169 raw job(s) before filtering.
+2026-08-30 16:15:32,156 [INFO] [Microsoft] Fetched 231 raw job(s) before filtering.
+2026-08-30 16:15:32,518 [INFO] [Oracle] 1 job(s) matched all filters.
+2026-08-30 16:15:40,701 [INFO] [Amazon] Fetched 2317 raw job(s) before filtering.
+2026-08-30 16:15:40,706 [INFO] [Amazon] 2 job(s) matched all filters.
+2026-08-30 16:15:42,995 [INFO] [Citi] Fetched 920 raw job(s) before filtering.
+2026-08-30 16:15:54,215 [INFO] [SAP] Fetched 582 raw job(s) before filtering.
+2026-08-30 16:15:55,903 [INFO] [SAP] 1 job(s) matched all filters.
+2026-08-30 16:16:04,107 [INFO] [Microsoft] 13 job(s) matched all filters.
+2026-08-30 16:16:12,219 [INFO] [Deloitte South Asia] Fetched 809 raw job(s) before filtering.
+2026-08-30 16:16:54,966 [INFO] [JPMorgan Chase] Fetched 7181 raw job(s) before filtering.
+2026-08-30 16:17:25,076 [INFO] [Deloitte South Asia] 51 job(s) matched all filters.
+2026-08-30 16:17:28,129 [INFO] [Citi] 29 job(s) matched all filters.
+2026-08-30 16:17:36,595 [INFO] [JPMorgan Chase] 13 job(s) matched all filters.
+2026-08-30 16:17:36,611 [INFO] Skipped 146 job(s) already seen on a previous day.
+2026-08-30 16:17:36,660 [INFO] Done. 0 new matching job(s) this run (of 146 total matched before cross-day dedup), 0 row(s) written to D:\Projects\early-explore-jobs\venv\Scripts\output\2026-08-30\job_search_results.xlsx.
+2026-08-30 16:18:46,824 [INFO] Loaded 19 companies from config.
+2026-08-30 16:18:46,824 [INFO] Today's output folder: D:\Projects\early-explore-jobs\venv\Scripts\output\2026-08-30
+2026-08-30 16:18:47,668 [ERROR] [PhonePe] Failed to fetch (greenhouse) after 3 attempt(s): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true
+2026-08-30 16:18:47,668 [INFO] [PhonePe] Fetched 0 raw job(s) before filtering.
+2026-08-30 16:18:47,669 [WARNING] [PhonePe] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 16:18:47,669 [INFO] [PhonePe] 0 job(s) matched all filters.
+2026-08-30 16:18:48,972 [INFO] [Mastercard] Phenom site reports 1090 total openings company-wide; pulling a best-effort keyword-scoped sample, not the full set.
+2026-08-30 16:18:49,649 [INFO] [Cohesity] Fetched 159 raw job(s) before filtering.
+2026-08-30 16:18:50,752 [INFO] [BP] Fetched 24 raw job(s) before filtering.
+2026-08-30 16:18:52,795 [INFO] [BP] 1 job(s) matched all filters.
+2026-08-30 16:18:54,270 [INFO] [NICE] Fetched 189 raw job(s) before filtering.
+2026-08-30 16:18:54,274 [INFO] [NICE] 5 job(s) matched all filters.
+2026-08-30 16:18:55,534 [ERROR] [DoorDash] Failed to fetch (doordash) after 3 attempt(s): 403 Client Error: Forbidden for url: https://careersatdoordash.com/job-search/?keyword=&location=India&spage=1
+2026-08-30 16:18:55,534 [INFO] [DoorDash] Fetched 0 raw job(s) before filtering.
+2026-08-30 16:18:55,534 [WARNING] [DoorDash] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 16:18:55,535 [INFO] [DoorDash] 0 job(s) matched all filters.
+2026-08-30 16:19:00,532 [INFO] [Cohesity] 7 job(s) matched all filters.
+2026-08-30 16:19:01,149 [INFO] [Mastercard] Fetched 139 raw job(s) before filtering.
+2026-08-30 16:19:01,150 [INFO] [Mastercard] 11 job(s) matched all filters.
+2026-08-30 16:19:03,965 [ERROR] [UBS] UBS search POST failed (500 Server Error: Internal Server Error for url: https://jobs.ubs.com/TgNewUI/Search/Ajax/MatchedJobs). This site requires an 'RFT' anti-bot header this script cannot compute (see fetch_ubs_brassring docstring) -- likely needs a real browser to solve, not a header tweak.
+2026-08-30 16:19:03,972 [INFO] [UBS] Fetched 0 raw job(s) before filtering.
+2026-08-30 16:19:03,972 [WARNING] [UBS] Zero jobs fetched — check this company's fetcher/selectors even though no exception was raised (a silent 0 often means a changed page structure, a blocked/anti-bot response, or missing headers).
+2026-08-30 16:19:03,972 [INFO] [UBS] 0 job(s) matched all filters.
+2026-08-30 16:19:09,097 [INFO] [Barclays] Fetched 547 raw job(s) before filtering.
+2026-08-30 16:19:09,497 [INFO] [Google] Page 1 returned identical results to the previous page -- &page= pagination isn't supported here, stopping.
+2026-08-30 16:19:09,501 [INFO] [Google] Fetched 20 raw job(s) before filtering.
+2026-08-30 16:19:09,502 [INFO] [Google] 0 job(s) matched all filters.
+2026-08-30 16:19:15,397 [INFO] [Barclays] 7 job(s) matched all filters.
+2026-08-30 16:19:24,877 [INFO] [Nutanix] Fetched 216 raw job(s) before filtering.
+2026-08-30 16:19:28,391 [INFO] [BNY] Fetched 1399 raw job(s) before filtering.
+2026-08-30 16:19:28,574 [INFO] [Citi] Fetched 920 raw job(s) before filtering.
+2026-08-30 16:19:29,472 [INFO] [Nutanix] 3 job(s) matched all filters.
+2026-08-30 16:19:30,428 [INFO] [BNY] 1 job(s) matched all filters.
+2026-08-30 16:19:38,036 [INFO] [Deloitte] Fetched 150 raw job(s) before filtering.
+2026-08-30 16:19:42,517 [INFO] [Deloitte] 1 job(s) matched all filters.
+2026-08-30 16:19:50,625 [INFO] [Oracle] Fetched 2169 raw job(s) before filtering.
+2026-08-30 16:19:52,099 [INFO] [Oracle] 1 job(s) matched all filters.
+2026-08-30 16:19:58,200 [INFO] [Microsoft] Fetched 231 raw job(s) before filtering.
+2026-08-30 16:20:11,801 [INFO] [Amazon] Fetched 2317 raw job(s) before filtering.
+2026-08-30 16:20:11,806 [INFO] [Amazon] 2 job(s) matched all filters.
+2026-08-30 16:20:19,338 [INFO] [SAP] Fetched 582 raw job(s) before filtering.
+2026-08-30 16:20:20,802 [INFO] [SAP] 1 job(s) matched all filters.
+2026-08-30 16:20:26,214 [INFO] [Deloitte South Asia] Fetched 809 raw job(s) before filtering.
+2026-08-30 16:20:32,248 [INFO] [Citi] 29 job(s) matched all filters.
+2026-08-30 16:20:37,083 [INFO] [Microsoft] 13 job(s) matched all filters.
+2026-08-30 16:21:18,509 [INFO] [JPMorgan Chase] Fetched 7181 raw job(s) before filtering.
+2026-08-30 16:21:43,910 [INFO] [Deloitte South Asia] 51 job(s) matched all filters.
+2026-08-30 16:21:59,090 [INFO] [JPMorgan Chase] 13 job(s) matched all filters.
+2026-08-30 16:21:59,097 [INFO] Skipped 146 job(s) already seen on a previous day.
+2026-08-30 16:21:59,152 [INFO] Done. 0 new matching job(s) this run (of 146 total matched before cross-day dedup), 0 row(s) written to D:\Projects\early-explore-jobs\venv\Scripts\output\2026-08-30\job_search_results.xlsx.

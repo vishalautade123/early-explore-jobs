@@ -1,0 +1,124 @@
+[
+  {
+    "_comment": "Oracle Cloud HCM (Fusion Recruiting) example — used by JPMorgan Chase, Goldman Sachs, Marriott, and many other large enterprises. Just needs the full careers URL; the script resolves the site number and API domain from it automatically.",
+    "name": "JPMorgan Chase",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs",
+    "ats": "oraclecloud"
+  },
+  {
+    "_comment": "Oracle Cloud on a vanity/custom domain (careers.oracle.com, not *.oraclecloud.com). api_domain is set to the backend tenant found via research (eeho.fa.us2.oraclecloud.com) -- NOT YET CONFIRMED WORKING, test it. If it still returns 0 jobs / errors, open browser DevTools -> Network tab on the careers page, find the 'recruitingCEJobRequisitions' request, and update api_domain to whatever host you see there.",
+    "name": "Oracle",
+    "url": "https://careers.oracle.com/en/sites/jobsearch/jobs",
+    "ats": "oraclecloud",
+    "api_domain": "eeho.fa.us2.oraclecloud.com"
+  },
+  {
+    "_comment": "Phenom People (CareerConnect) example. First ~10 jobs come from data embedded in the page itself (verified against real captured traffic) -- reliable. Getting beyond that uses best-effort keyword-scoped queries (see PAGINATION_KEYWORDS in main.py), NOT confirmed to return full coverage for every tenant. Note: Mastercard's real ATS is Workday underneath; Phenom is just the public search layer, and job links go straight to the Workday apply page.",
+    "name": "Mastercard",
+    "url": "https://careers.mastercard.com/us/en/search-results",
+    "ats": "phenom"
+  },
+  {
+    "_comment": "PhonePe uses Greenhouse directly -- fully supported, no caveats.",
+    "name": "PhonePe",
+    "url": "https://boards.greenhouse.io/phonepe",
+    "ats": "greenhouse"
+  },
+  {
+    "_comment": "Amazon's own in-house job search API (amazon.jobs). Clean, well-structured, full descriptions included -- verified against real captured traffic. Most reliable integration in this whole config.",
+    "name": "Amazon",
+    "url": "https://www.amazon.jobs/en/search",
+    "ats": "amazon"
+  },
+  {
+    "_comment": "BP uses Algolia search (production_bp_jobs index) -- verified against real captured traffic. Job link pattern (careers.bp.com/job-description/{job_code}) confirmed via web search. Description is only a short highlighted snippet, not the full JD -- experience-years filtering will be less reliable here.",
+    "name": "BP",
+    "url": "https://careers.bp.com/listing",
+    "ats": "bp_algolia"
+  },
+  {
+    "_comment": "Cohesity's careers page returns ALL open jobs (193 at capture time) in a single request, grouped by department -- no pagination, very efficient. Verified against real captured traffic. No posted-date or description available from this endpoint though, so date filtering can't apply (all jobs pass through) and experience filtering will show 'Unknown' for all of them. Real ATS is Workday underneath.",
+    "name": "Cohesity",
+    "url": "https://www.cohesity.com/careers/open-positions/",
+    "ats": "cohesity"
+  },
+  {
+    "_comment": "Radancy/TalentBrew platform -- verified against real captured traffic. No posted-date field available from this endpoint, so date filtering can't apply here (all jobs pass through, flagged Unknown).",
+    "name": "Citi",
+    "url": "https://jobs.citi.com/search-jobs",
+    "ats": "radancy"
+  },
+  {
+    "_comment": "Same Radancy/TalentBrew platform as Citi -- one fetcher covers both. Same posted-date limitation applies.",
+    "name": "Barclays",
+    "url": "https://search.jobs.barclays/search-jobs",
+    "ats": "radancy"
+  },
+  {
+    "_comment": "SAP SuccessFactors Career Site Builder -- verified against real captured traffic. No posted-date shown on listing rows, so date filtering can't apply here (all jobs pass through, flagged Unknown).",
+    "name": "SAP",
+    "url": "https://jobs.sap.com/search/",
+    "ats": "sap_successfactors"
+  },
+  {
+    "_comment": "Nutanix's Umbraco-based job board -- verified against real captured traffic. No posted-date shown on listing cards, so date filtering can't apply here (all jobs pass through, flagged Unknown).",
+    "name": "Nutanix",
+    "url": "https://careers.nutanix.com/en/jobs/",
+    "ats": "nutanix"
+  },
+  {
+    "_comment": "NICE actually runs on Greenhouse under the hood (board token 'nice' found embedded in their Next.js page's RSC data) -- fully supported, no caveats, same as PhonePe.",
+    "name": "NICE",
+    "url": "https://boards.greenhouse.io/nice",
+    "ats": "greenhouse"
+  },
+  {
+    "_comment": "DoorDash's custom WordPress job board -- verified against real captured traffic. Location filtering works server-side (?location=India), so this pulls pre-filtered results directly rather than keyword-guessing. No posted-date on listing cards.",
+    "name": "DoorDash",
+    "url": "https://careersatdoordash.com/job-search/",
+    "ats": "doordash"
+  },
+  {
+    "_comment": "Deloitte USI's legacy Oracle Taleo-based portal -- verified against real captured traffic (595 total India openings at capture time). Paginated 10 at a time, capped at 150 jobs by default in main.py (fetch_deloitte) -- raise max_jobs there for deeper coverage. No posted-date field available.",
+    "name": "Deloitte",
+    "url": "https://usijobs.deloitte.com/en_US/careersUSI/SearchJobs/India",
+    "ats": "deloitte"
+  },
+  {
+    "_comment": "UBS's BrassRing (Kenexa/IBM) career site -- verified against real captured traffic, including a real posted-date field (rare among today's batch). Requires extracting a session token from the careers page on each run, which the fetcher does automatically. A single unfiltered request already returns all India openings (19 at capture time), so no pagination needed.",
+    "name": "UBS",
+    "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=searchResults&SearchType=linkquery&LinkID=15231",
+    "ats": "ubs_brassring"
+  },
+  {
+    "_comment": "Oracle Cloud HCM, same platform as JPMorgan Chase -- this tenant is BNY (Bank of New York Mellon). Site number resolves to CX_3001 via the same fallback mechanism used for other non-CX-prefixed tenants -- confirmed against real captured traffic.",
+    "name": "BNY",
+    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/jobs",
+    "ats": "oraclecloud"
+  },
+  {
+    "_comment": "Google Careers. Job data comes from an internal AF_initDataCallback block embedded in the page -- verified against real captured traffic, full descriptions included. Pagination via &page=N is UNVERIFIED beyond page 1 (only page 1 was captured) -- watch scraper.log for a note if it detects pagination isn't working.",
+    "name": "Google",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/?location=India&hl=en-GB",
+    "ats": "google"
+  },
+  {
+    "_comment": "Microsoft Careers. Clean dedicated JSON search API -- verified against real captured traffic. Full descriptions fetched on-demand only for jobs that already pass the cheap filters (title/date/location), same pattern as Oracle Cloud.",
+    "name": "Microsoft",
+    "url": "https://apply.careers.microsoft.com/careers?location=India",
+    "ats": "microsoft"
+  },
+  {
+    "_comment": "Deloitte South Asia -- a DIFFERENT platform from the 'Deloitte' entry above (that one is Oracle Taleo/usijobs). This one is SAP SuccessFactors, same platform as the SAP entry itself, just a different frontend template -- reuses fetch_sap directly, confirmed working against real captured traffic (same tr.data-row/a.jobTitle-link markup).",
+    "name": "Deloitte South Asia",
+    "url": "https://southasiacareers.deloitte.com/search/",
+    "ats": "sap_successfactors"
+  },
+
+  {
+    "_comment": "BlackRock -- same Radancy/TalentBrew platform as Citi and Barclays (confirmed via live fetch: tbcdn.talentbrew.com, same jobs-search-analytics.prod.use1.radancy.net infra). Reuses fetch_radancy with zero new code. The bare /search-jobs entry point works standalone (354 total jobs company-wide at check time), same as Citi/Barclays' convention.",
+    "name": "BlackRock",
+    "url": "https://careers.blackrock.com/search-jobs",
+    "ats": "radancy"
+  }
+]
